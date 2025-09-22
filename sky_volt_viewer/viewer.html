@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sky Volt 3D Viewer</title>
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    model-viewer {
+      width: 90%;
+      height: 90%;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+  </style>
+</head>
+<body>
+  <model-viewer src="sky_volt.glb"
+                alt="Drone with Laser Wireless Charging System"
+                auto-rotate
+                camera-controls
+                autoplay
+                shadow-intensity="1"
+                exposure="1.2"
+                ar>
+  </model-viewer>
+</body>
+</html>
